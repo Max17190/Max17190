@@ -1,6 +1,6 @@
 # Hi, I'm Max Loffgren.
 
-I'm a CS student at Rice University and a Member Technical Staff Intern at Firecrawl. My research focuses on LLM faithfulness and mechanistic interpretability, measuring when chain-of-thought steps reflect what drives model outputs.
+I'm a Member Technical Staff at Firecrawl and CS at Rice University. My research focuses on LLM faithfulness and mechanistic interpretability, measuring when chain-of-thought steps reflect what drives model outputs.
 
 ## Research
 
