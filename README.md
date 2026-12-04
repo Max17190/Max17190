@@ -8,7 +8,7 @@ I'm a Member Technical Staff at Firecrawl and CS at Rice University. My research
 
 ## Projects
 
-**[Open Max](https://github.com/Max17190/open-max)** Minimal coding agent in Rust for any model. It writes its own tools and runs them on the next turn. Optimized for prompt caching and token efficiency. [useopenmax.dev](https://useopenmax.dev)
+**[Open Max](https://github.com/Max17190/open-max)** Terminal coding agent written in Rust, optimized for prompt caching and token efficiency. It writes its own tools and runs them on the next turn. [useopenmax.dev](https://useopenmax.dev)
 
 **[Amazon Inventory Monitor](https://github.com/Max17190/amazon-monitor)** Real-time restock monitor for high-demand Amazon products, async batch polling with transition alerts for restocks. 100ms p50 restock latency from us-east-1.
 
