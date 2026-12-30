@@ -8,8 +8,8 @@ I'm a Member Technical Staff at Firecrawl and CS at Rice University. My research
 
 ## Projects
 
-**[Open Max](https://github.com/Max17190/open-max)** Terminal coding agent written in Rust, optimized for prompt caching and token efficiency. It writes its own tools and runs them on the next turn. [useopenmax.dev](https://useopenmax.dev)
+**[MaxQ](https://maxquery.dev)** Database for agent trajectories written in Rust, backed by S3. Stores runs at under 1 byte per token, searches in milliseconds, forks any turn, and exports training batches.
 
-**[Amazon Inventory Monitor](https://github.com/Max17190/amazon-monitor)** Real-time restock monitor for high-demand Amazon products, async batch polling with transition alerts for restocks. 100ms p50 restock latency from us-east-1.
+**[Open Max](https://github.com/Max17190/open-max)** Terminal coding agent written in Rust, optimized for prompt caching and token efficiency. It writes its own tools and runs them on the next turn. [useopenmax.dev](https://useopenmax.dev)
 
 I'm based in San Francisco. You can find more on [LinkedIn](https://www.linkedin.com/in/max-loffgren/).
